@@ -20,7 +20,6 @@ export default function Home() {
   return (
     <div className="main-container">
 
-      // Main menu
       {view === "menu" && (
         <div className="form-card">
           <h1>Household Appliance System</h1>
@@ -33,7 +32,6 @@ export default function Home() {
         </div>
       )}
 
-      // Add form view
       {view === "add" && (
         <div className="form-card expanded">
           <button className="back-link" onClick={goHome}>← Back to Home</button>
@@ -42,7 +40,6 @@ export default function Home() {
         </div>
       )}
 
-      // Search form view
       {view === "search" && (
         <div className="form-card">
           <button className="back-link" onClick={goHome}>← Back to Home</button>
@@ -51,7 +48,6 @@ export default function Home() {
         </div>
       )}
       
-      // Update form view
       {view === "update" && (
         <div className="form-card">
           <button className="back-link" onClick={goHome}>← Back</button>
@@ -60,7 +56,6 @@ export default function Home() {
         </div>
       )}
 
-      // Delete form view
       {view === "delete" && (
         <div className="form-card">
           <button className="back-link" onClick={goHome}>← Back</button>

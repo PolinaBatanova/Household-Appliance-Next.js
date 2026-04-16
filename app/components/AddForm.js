@@ -58,8 +58,6 @@ export default function AddForm({ onComplete }) {
 
   return (
     <form onSubmit={handleSubmit} className="inventory-form">
-
-      // User details section
       <div className="form-section">
         <h3>User Details</h3>
         <div className="grid-2">
@@ -72,7 +70,6 @@ export default function AddForm({ onComplete }) {
         <input name="eircode" value={form.eircode} placeholder="Eircode (e.g., D01 A234)" onChange={handleChange} required />
       </div>
       
-      // Appliance details section
       <div className="form-section">
         <h3>Appliance Details</h3>
         <div className="grid-2">
